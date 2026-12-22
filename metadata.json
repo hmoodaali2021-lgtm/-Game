@@ -1,0 +1,6 @@
+{
+  "name": "WORLD NATIONS — أمَم العالم",
+  "description": "Realistic 2D geopolitical grand strategy and nation simulation game for Asia and Africa with economic, military, diplomatic AI, treaties, and offline-capable PWA support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
